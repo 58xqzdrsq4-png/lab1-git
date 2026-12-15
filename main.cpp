@@ -9,7 +9,7 @@ double rhombusPerimeter(double a) {
     return 4 * a;
 }
 void rhombusInfo() {
-    cout << "Фигура: Ромб - вариант 10\n";
+    cout << "Фигура: Ромб (вариант 10)\n";
     cout << "Количество сторон: 4\n";
     cout << "Все стороны равны\n";
 }
