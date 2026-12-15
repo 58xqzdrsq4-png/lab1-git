@@ -8,7 +8,11 @@ double rhombusAreaDiag(double d1, double d2) {
 double rhombusPerimeter(double a) {
     return 4 * a;
 }
-
+void rhombusInfo() {
+    cout << "Фигура: ромб\n";
+    cout << "Количество сторон: 4\n";
+    cout << "Все стороны равны\n";
+}
 int main() {
     int choice;
     double d1, d2, a;
@@ -17,6 +21,7 @@ int main() {
         cout << "\n=== Вариант 10: ромб ===\n";
         cout << "1. Площадь\n";
         cout << "2. Периметр\n";
+	cout << "3. Информация о ромбе\n";
         cout << "0. Выход\n";
         cout << "Выберите пункт: ";
 
@@ -42,6 +47,9 @@ int main() {
                 else
                     cout << "Ошибка ввода\n";
                 break;
+	    case 3:
+		rhombusInfo();
+		break;
 
             case 0:
                 cout << "Работа завершена.\n";
