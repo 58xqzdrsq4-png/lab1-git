@@ -5,13 +5,18 @@ double rhombusAreaDiag(double d1, double d2) {
     return d1 * d2 / 2;
 }
 
+double rhombusPerimeter(double a) {
+    return 4 * a;
+}
+
 int main() {
     int choice;
-    double d1, d2;
+    double d1, d2, a;
 
     do {
         cout << "\n=== Вариант 10: ромб ===\n";
         cout << "1. Площадь\n";
+        cout << "2. Периметр\n";
         cout << "0. Выход\n";
         cout << "Выберите пункт: ";
 
@@ -19,15 +24,23 @@ int main() {
 
         switch (choice) {
             case 1:
-                cout << "Введите диагонали d1 и d2: ";
+                cout << "Введите диагонали: ";
                 cin >> d1 >> d2;
 
-                if (d1 > 0 && d2 > 0) {
-                    cout << "Площадь = "
-                         << rhombusAreaDiag(d1, d2) << "\n";
-                } else {
-                    cout << "Ошибка: числа должны быть положительными.\n";
-                }
+                if (d1 > 0 && d2 > 0)
+                    cout << "Площадь = " << rhombusAreaDiag(d1, d2) << "\n";
+                else
+                    cout << "Ошибка ввода\n";
+                break;
+
+            case 2:
+                cout << "Введите сторону ромба: ";
+                cin >> a;
+
+                if (a > 0)
+                    cout << "Периметр = " << rhombusPerimeter(a) << "\n";
+                else
+                    cout << "Ошибка ввода\n";
                 break;
 
             case 0:
